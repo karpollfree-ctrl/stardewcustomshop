@@ -1,0 +1,15 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net6.0</TargetFramework>
+    <AssemblyName>MyShopMod</AssemblyName>
+    <RootNamespace>MyShopMod</RootNamespace>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <Reference Include="StardewModdingAPI">
+      <HintPath>..\Stardew Valley\Mods\SMAPI\StardewModdingAPI.dll</HintPath>
+    </Reference>
+  </ItemGroup>
+
+</Project>
